@@ -28,6 +28,7 @@
     "asg:due:62094": "cee1786a100d9600",
     "asg:due:75514": "95e7ed9905722cdc",
     "asg:due:75515": "9e29db3308262bf5",
+    "asg:due:75517": "86c7db2286a42216",
     "asg:due:75521": "44cecc5e7b741a73",
     "asg:due:75522": "f50e467324916c75",
     "asg:due:75523": "e258b92d291e981a",
@@ -78,6 +79,7 @@
     "asg:grade:62094": "9783fe2d44c5a31a",
     "asg:grade:75514": "45ca31c3315a5978",
     "asg:grade:75515": "f29ae8c5f231f4c3",
+    "asg:grade:75517": "45ca31c3315a5978",
     "asg:grade:75521": "e793df22f02e6597",
     "asg:grade:75522": "6479e49299cad5f5",
     "asg:grade:75523": "45ca31c3315a5978",
@@ -128,6 +130,7 @@
     "asg:meta:62094": "cfd04586ef1a22e3",
     "asg:meta:75514": "eacc29b0bc66b968",
     "asg:meta:75515": "66b438438445e6fd",
+    "asg:meta:75517": "3d84eeb651617f04",
     "asg:meta:75521": "80e4edf414015812",
     "asg:meta:75522": "a1896570424def25",
     "asg:meta:75523": "e8ef4dbbfc795ca6",
@@ -387,6 +390,7 @@
     "moditem:227399": "574771d4a5bc9a96",
     "moditem:227400": "3db11f029650926c",
     "moditem:227401": "df9085efc3a9ba90",
+    "moditem:227402": "23ffe34266bdae02",
     "moditem:227403": "2c55eb13ec2d5739",
     "moditem:227404": "a4d3af3ca18cd82b",
     "moditem:227406": "f6ba7d54af7fb410",
@@ -587,9 +591,11 @@
     "syllabus:6998": "34585495b93c3aa4",
     "syllabus:7049": "693925e3b45974c2",
     "syllabus:7100": "8d382a9f73617929",
-    "syllabus:7447": "e3b0c44298fc1c14"
+    "syllabus:7447": "e3b0c44298fc1c14",
+    "todo:97704bbc306b697c": "ea2cc559aba29a17"
   },
   "reminded_2h": {
+    "asg:75517": "86c7db2286a42216",
     "asg:96262": "7046c17cba9de9e0",
     "plan:planner_note:247": "d83cd0ba5861dabc"
   }
