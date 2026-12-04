@@ -30,6 +30,7 @@
     "asg:due:75515": "9e29db3308262bf5",
     "asg:due:75516": "0885da0bcf2beb68",
     "asg:due:75517": "86c7db2286a42216",
+    "asg:due:75518": "1901344e2e9f20fc",
     "asg:due:75521": "44cecc5e7b741a73",
     "asg:due:75522": "f50e467324916c75",
     "asg:due:75523": "e258b92d291e981a",
@@ -82,6 +83,7 @@
     "asg:grade:75515": "f29ae8c5f231f4c3",
     "asg:grade:75516": "c2fb80048166c7e4",
     "asg:grade:75517": "88735eb307bf6b6b",
+    "asg:grade:75518": "45ca31c3315a5978",
     "asg:grade:75521": "e793df22f02e6597",
     "asg:grade:75522": "6479e49299cad5f5",
     "asg:grade:75523": "45ca31c3315a5978",
@@ -134,6 +136,7 @@
     "asg:meta:75515": "66b438438445e6fd",
     "asg:meta:75516": "de3e0f9141443e5b",
     "asg:meta:75517": "3d84eeb651617f04",
+    "asg:meta:75518": "53c5babb702c857a",
     "asg:meta:75521": "80e4edf414015812",
     "asg:meta:75522": "a1896570424def25",
     "asg:meta:75523": "e8ef4dbbfc795ca6",
@@ -578,6 +581,7 @@
     "plan:planner_note:247": "b938430d726f8a6d",
     "plan:planner_note:248": "2966d3177feea639",
     "plan:planner_note:250": "a3f352bd33e0b6e3",
+    "plan:quiz:47203": "ce2b00948ea6fd40",
     "quiz:47188": "d5c42048d00a092e",
     "quiz:47189": "ef0d11f2c8f2a39b",
     "quiz:47190": "9a8bed2bec3f1bb4",
@@ -600,7 +604,9 @@
   },
   "reminded_2h": {
     "asg:75517": "86c7db2286a42216",
+    "asg:75518": "1901344e2e9f20fc",
     "asg:96262": "7046c17cba9de9e0",
-    "plan:planner_note:247": "d83cd0ba5861dabc"
+    "plan:planner_note:247": "d83cd0ba5861dabc",
+    "plan:quiz:47203": "1901344e2e9f20fc"
   }
 }
